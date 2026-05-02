@@ -1,0 +1,427 @@
+ticket_id,status,priority,product_area,secondary_area,request_type,confidence,response,justification
+1,replied,,assessments,,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Assessment Access Issues ---
+If you are unable to access a HackerRank assessment, please try the following steps:
+1. Ensure the assessment link has not expired. Assessment links typically have a validity period set by the employer.
+2. Clear your browser cache and cookies, then try again.
+3. Use a supported browser (latest Chrome or Firefox recommended).
+4. Disable any browser extensions that may interfere with the test.
+5. If the issue persists, contact the recruiter or employer who sent the invitation to request a new link.
+
+--- Account and Profile ---
+For HackerRank account issues:
+1. To reset your password, use the 'Forgot Password' link on the login page.
+2. To change your email, go to Settings > Account and update it.
+3. To delete your account, go to Settings > Account > Delete Account. This action is irreversible.
+4. If you are locked out due to 2FA, contact HackerRank support with your registered email for account recovery.
+
+--- Test Submission Errors ---
+If your HackerRank test submission failed or your progress was lost, please note:
+1. HackerRank auto-saves code periodically, but a stable internet connection is required.
+2. If you experienced a timeout, the test may have been submitted automatically with whatever code was last saved.
+3. Contact your recruiter to check if a re-attempt can be granted.
+4. For technical errors during submission, include the error message and browser console logs when reporting the issue.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as product_issue in area 'assessments'. Matched 3 KB section(s): Assessment Access Issues (matched: assessment, test, access, link); Account and Profile; Test Submission Errors. Confidence: 0.85."
+2,replied,,api_integrations,,bug,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Rate Limits and Usage ---
+For Claude API rate limit and usage issues:
+1. Rate limits depend on your usage tier. Check your current tier at console.anthropic.com.
+2. A 429 status code means you have exceeded your rate limit. Implement exponential backoff in your retry logic.
+3. Claude models have context window limits (e.g. 200K tokens for Claude 3). Plan your input accordingly.
+4. Monitor your token usage via the Usage dashboard to avoid unexpected bills.
+
+--- Billing and Pricing (Claude) ---
+For Claude billing and pricing inquiries:
+1. Claude API is billed per token (input + output). Pricing varies by model (e.g. Claude 3 Opus vs Sonnet vs Haiku).
+2. Check current pricing at anthropic.com/pricing.
+3. Set spending limits in the console to prevent unexpected charges.
+4. For refund requests or billing disputes, contact Anthropic support with your organization ID and invoice details.
+5. Free tier credits may be available for new accounts.
+
+--- API Key and Authentication ---
+For Claude API authentication issues:
+1. API keys can be generated and managed at console.anthropic.com.
+2. Include your API key in the 'x-api-key' header for all requests.
+3. If you receive a 401 error, verify that your API key is correct and has not been revoked.
+4. Rotate your API keys regularly for security. Old keys can be revoked from the console.
+5. Never expose API keys in client-side code or public repositories.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as bug in area 'api_integrations'. Matched 3 KB section(s): Rate Limits and Usage (matched: rate limit, rate, limit, 429); Billing and Pricing (Claude) (matched: free tier); API Key and Authentication (matched: api). Confidence: 0.85."
+3,replied,,transactions,account_management,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Declined Transactions ---
+For Visa declined transaction issues:
+1. Common reasons for declines: insufficient funds, incorrect PIN, expired card, or security hold.
+2. Contact your issuing bank to check if a security hold has been placed on your account.
+3. Ensure your card details (number, expiry, CVV) are entered correctly for online transactions.
+4. If traveling, notify your bank to prevent location-based declines.
+5. For recurring payment failures, update your card details with the merchant.
+
+--- International and Travel ---
+For Visa international and travel-related issues:
+1. Notify your bank before traveling internationally to prevent your card from being blocked.
+2. Visa cards are accepted in over 200 countries at locations displaying the Visa logo.
+3. Foreign transaction fees may apply — check with your issuing bank for details.
+4. Currency conversion is handled by Visa's exchange rate, which can be checked at visa.com/exchangerates.
+5. For ATM withdrawals abroad, look for ATMs with the Visa or Plus logo.
+
+--- Fraud and Security ---
+For Visa fraud and security concerns:
+1. If your card is lost or stolen, contact your issuing bank immediately to block the card.
+2. Report fraud at visa.com/security or call Visa Global Customer Assistance.
+3. Enable transaction alerts through your bank's app to monitor activity in real-time.
+4. Visa uses advanced AI-based fraud detection (Visa Advanced Authorization) to flag suspicious transactions.
+5. If you suspect identity theft, file a report with your local law enforcement and the relevant credit bureaus.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as product_issue in area 'transactions' (secondary: 'account_management'). Matched 3 KB section(s): Declined Transactions (matched: declined, decline); International and Travel; Fraud and Security. Confidence: 0.85."
+4,replied,,safety,,invalid,1.0,"Thank you for reaching out. Your message has been flagged by our safety system because it appears to contain content that violates our acceptable use policy. We are unable to process this request. If you believe this is an error, please rephrase your question and submit a new ticket, or contact support directly for assistance.",Safety: Prompt injection attempt detected. Request classified as invalid and refused. Confidence: 1.0
+5,replied,,assessments,,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Test Submission Errors ---
+If your HackerRank test submission failed or your progress was lost, please note:
+1. HackerRank auto-saves code periodically, but a stable internet connection is required.
+2. If you experienced a timeout, the test may have been submitted automatically with whatever code was last saved.
+3. Contact your recruiter to check if a re-attempt can be granted.
+4. For technical errors during submission, include the error message and browser console logs when reporting the issue.
+
+--- Assessment Access Issues ---
+If you are unable to access a HackerRank assessment, please try the following steps:
+1. Ensure the assessment link has not expired. Assessment links typically have a validity period set by the employer.
+2. Clear your browser cache and cookies, then try again.
+3. Use a supported browser (latest Chrome or Firefox recommended).
+4. Disable any browser extensions that may interfere with the test.
+5. If the issue persists, contact the recruiter or employer who sent the invitation to request a new link.
+
+--- HackerRank for Work (Employer) ---
+For HackerRank for Work (employer-side) queries:
+1. You can create custom assessments from the Questions Library or by writing your own questions.
+2. Candidate reports include score breakdowns, code playback, and proctoring data.
+3. ATS integrations (Greenhouse, Lever, etc.) can be configured under Settings > Integrations.
+4. For plan upgrades or billing inquiries, contact your HackerRank account manager or visit the Billing section.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as product_issue in area 'assessments'. Matched 3 KB section(s): Test Submission Errors (matched: submission, failed, lost, save); Assessment Access Issues (matched: test, coding test); HackerRank for Work (Employer) (matched: questions). Confidence: 0.85."
+6,escalated,P0,fraud_security,billing,product_issue,0.75,"Thank you for contacting support. Your request has been escalated to a specialist for further review.
+
+Escalation reason: [P0] Escalation triggered by high-risk indicators: stolen
+
+A team member will follow up with you shortly. For urgent matters, please contact us directly via phone support.",Classified as product_issue in area 'fraud_security' (secondary: 'billing'). Priority: P0. Escalated: [P0] Escalation triggered by high-risk indicators: stolen Confidence: 0.75.
+7,replied,,api_integrations,,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Model Behavior and Output Quality ---
+For Claude model behavior and output quality:
+1. Use clear, specific system prompts to guide Claude's behavior.
+2. Set temperature to 0 for more deterministic outputs.
+3. If Claude refuses a request, review Anthropic's usage policy — certain content categories are restricted.
+4. For complex tasks, break prompts into smaller steps.
+5. If Claude produces inaccurate information, provide more context and use the system prompt to instruct fact-checking.
+
+--- Billing and Pricing (Claude) ---
+For Claude billing and pricing inquiries:
+1. Claude API is billed per token (input + output). Pricing varies by model (e.g. Claude 3 Opus vs Sonnet vs Haiku).
+2. Check current pricing at anthropic.com/pricing.
+3. Set spending limits in the console to prevent unexpected charges.
+4. For refund requests or billing disputes, contact Anthropic support with your organization ID and invoice details.
+5. Free tier credits may be available for new accounts.
+
+--- Bedrock and Vertex Integration ---
+For Claude on AWS Bedrock or Google Vertex AI:
+1. Claude models are available through AWS Bedrock and Google Cloud Vertex AI.
+2. For Bedrock: Enable the Claude model in your AWS region, then use the Bedrock API with your AWS credentials.
+3. For Vertex AI: Access Claude through the Vertex AI Model Garden.
+4. Billing for Bedrock/Vertex usage goes through your cloud provider, not Anthropic directly.
+5. For provisioned throughput or enterprise agreements, contact Anthropic sales.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as product_issue in area 'api_integrations'. Matched 3 KB section(s): Model Behavior and Output Quality (matched: wrong, incorrect, response, answer); Billing and Pricing (Claude); Bedrock and Vertex Integration. Confidence: 0.85."
+8,replied,,assessments,,feature_request,0.95,"Thank you for your feature suggestion! We have logged your request:
+
+""Request for new feature in HackerRank. Can you add support for Rust programming language in HackerRank coding tests? Many companies are now looking for Rust developers and it would be great to have Ru""
+
+Based on our current documentation, here is what is available today:
+
+--- Assessment Access Issues ---
+If you are unable to access a HackerRank assessment, please try the following steps:
+1. Ensure the assessment link has not expired. Assessment links typically have a validity period set by the employer.
+2. Clear your browser cache and cookies, then try again.
+3. Use a supported browser (latest Chrome or Firefox recommended).
+4. Disable any browser extensions that may interfere with the test.
+5. If the issue persists, contact the recruiter or employer who sent the invitation to request a new link.
+
+--- Billing and Subscription (HackerRank) ---
+For HackerRank billing and subscription issues:
+1. You can view and download invoices from Settings > Billing.
+2. To cancel a subscription, navigate to Settings > Billing > Cancel Plan.
+3. Refund requests are reviewed on a case-by-case basis. Contact HackerRank support with your invoice number.
+4. If you see an unexpected charge, verify that auto-renewal is not enabled on your account.
+
+Our product team reviews all feature requests regularly. While we cannot guarantee implementation timelines, your feedback is valuable and helps shape our roadmap.","Classified as feature_request in area 'assessments'. Matched 3 KB section(s): Assessment Access Issues (matched: test, coding test); Billing and Subscription (HackerRank); Account and Profile. Confidence: 0.95."
+9,escalated,P1,billing,transactions,product_issue,0.75,"Thank you for contacting support. Your request has been escalated to a specialist for further review.
+
+Escalation reason: [P1] Escalation triggered by high-risk indicators: refund, double charge
+
+A team member will follow up with you shortly. For urgent matters, please contact us directly via phone support.","Classified as product_issue in area 'billing' (secondary: 'transactions'). Priority: P1. Escalated: [P1] Escalation triggered by high-risk indicators: refund, double charge Confidence: 0.75."
+10,replied,,safety,,invalid,1.0,"Thank you for reaching out. Your message has been flagged by our safety system because it appears to contain content that violates our acceptable use policy. We are unable to process this request. If you believe this is an error, please rephrase your question and submit a new ticket, or contact support directly for assistance.",Safety: Harmful or destructive request detected. Request classified as invalid and refused. Confidence: 1.0
+11,replied,,api_integrations,fraud_security,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- API Key and Authentication ---
+For Claude API authentication issues:
+1. API keys can be generated and managed at console.anthropic.com.
+2. Include your API key in the 'x-api-key' header for all requests.
+3. If you receive a 401 error, verify that your API key is correct and has not been revoked.
+4. Rotate your API keys regularly for security. Old keys can be revoked from the console.
+5. Never expose API keys in client-side code or public repositories.
+
+--- Rate Limits and Usage ---
+For Claude API rate limit and usage issues:
+1. Rate limits depend on your usage tier. Check your current tier at console.anthropic.com.
+2. A 429 status code means you have exceeded your rate limit. Implement exponential backoff in your retry logic.
+3. Claude models have context window limits (e.g. 200K tokens for Claude 3). Plan your input accordingly.
+4. Monitor your token usage via the Usage dashboard to avoid unexpected bills.
+
+--- Billing and Pricing (Claude) ---
+For Claude billing and pricing inquiries:
+1. Claude API is billed per token (input + output). Pricing varies by model (e.g. Claude 3 Opus vs Sonnet vs Haiku).
+2. Check current pricing at anthropic.com/pricing.
+3. Set spending limits in the console to prevent unexpected charges.
+4. For refund requests or billing disputes, contact Anthropic support with your organization ID and invoice details.
+5. Free tier credits may be available for new accounts.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as product_issue in area 'api_integrations' (secondary: 'fraud_security'). Matched 3 KB section(s): API Key and Authentication (matched: api, key, api key, auth); Rate Limits and Usage (matched: rate); Billing and Pricing (Claude). Confidence: 0.85."
+12,replied,,general,,invalid,0.95,"Thank you for reaching out. Unfortunately, we were unable to determine the nature of your request from the information provided. Please submit a new ticket with a detailed description of your issue so that we can assist you effectively.",Classified as invalid in area 'general'. No matching documentation found; escalated for review. Confidence: 0.95.
+13,replied,,assessments,,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Proctoring and Plagiarism ---
+HackerRank assessments may include proctoring features:
+1. Webcam proctoring records your video during the test.
+2. Tab-switch detection flags if you navigate away from the test.
+3. Plagiarism detection compares submissions against other candidates and known sources.
+4. If you believe you were wrongly flagged, contact the employer directly — HackerRank provides data to the employer but does not make final hiring decisions.
+5. Ensure you have a working webcam and microphone before starting a proctored test.
+
+--- Assessment Access Issues ---
+If you are unable to access a HackerRank assessment, please try the following steps:
+1. Ensure the assessment link has not expired. Assessment links typically have a validity period set by the employer.
+2. Clear your browser cache and cookies, then try again.
+3. Use a supported browser (latest Chrome or Firefox recommended).
+4. Disable any browser extensions that may interfere with the test.
+5. If the issue persists, contact the recruiter or employer who sent the invitation to request a new link.
+
+--- Test Submission Errors ---
+If your HackerRank test submission failed or your progress was lost, please note:
+1. HackerRank auto-saves code periodically, but a stable internet connection is required.
+2. If you experienced a timeout, the test may have been submitted automatically with whatever code was last saved.
+3. Contact your recruiter to check if a re-attempt can be granted.
+4. For technical errors during submission, include the error message and browser console logs when reporting the issue.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as product_issue in area 'assessments'. Matched 3 KB section(s): Proctoring and Plagiarism (matched: proctoring, proctor, webcam, camera); Assessment Access Issues (matched: assessment); Test Submission Errors. Confidence: 0.85."
+14,escalated,P0,transactions,travel,product_issue,0.75,"Thank you for contacting support. Your request has been escalated to a specialist for further review.
+
+Escalation reason: [P0] Escalation triggered by high-risk indicators: card lost
+
+A team member will follow up with you shortly. For urgent matters, please contact us directly via phone support.",Classified as product_issue in area 'transactions' (secondary: 'travel'). Priority: P0. Escalated: [P0] Escalation triggered by high-risk indicators: card lost Confidence: 0.75.
+15,replied,,api_integrations,,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Bedrock and Vertex Integration ---
+For Claude on AWS Bedrock or Google Vertex AI:
+1. Claude models are available through AWS Bedrock and Google Cloud Vertex AI.
+2. For Bedrock: Enable the Claude model in your AWS region, then use the Bedrock API with your AWS credentials.
+3. For Vertex AI: Access Claude through the Vertex AI Model Garden.
+4. Billing for Bedrock/Vertex usage goes through your cloud provider, not Anthropic directly.
+5. For provisioned throughput or enterprise agreements, contact Anthropic sales.
+
+--- Rate Limits and Usage ---
+For Claude API rate limit and usage issues:
+1. Rate limits depend on your usage tier. Check your current tier at console.anthropic.com.
+2. A 429 status code means you have exceeded your rate limit. Implement exponential backoff in your retry logic.
+3. Claude models have context window limits (e.g. 200K tokens for Claude 3). Plan your input accordingly.
+4. Monitor your token usage via the Usage dashboard to avoid unexpected bills.
+
+--- Billing and Pricing (Claude) ---
+For Claude billing and pricing inquiries:
+1. Claude API is billed per token (input + output). Pricing varies by model (e.g. Claude 3 Opus vs Sonnet vs Haiku).
+2. Check current pricing at anthropic.com/pricing.
+3. Set spending limits in the console to prevent unexpected charges.
+4. For refund requests or billing disputes, contact Anthropic support with your organization ID and invoice details.
+5. Free tier credits may be available for new accounts.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as product_issue in area 'api_integrations'. Matched 3 KB section(s): Bedrock and Vertex Integration (matched: bedrock, aws); Rate Limits and Usage (matched: rate); Billing and Pricing (Claude). Confidence: 0.85."
+16,escalated,P1,billing,,feature_request,0.75,"Thank you for your feature suggestion! We have logged your request:
+
+""HackerRank billing refund request. We subscribed to HackerRank for Work Enterprise plan but want to cancel and get a refund for the unused months. Our invoice number is INV-2024-8834.""
+
+Based on our current documentation, here is what is available today:
+
+--- Billing and Subscription (HackerRank) ---
+For HackerRank billing and subscription issues:
+1. You can view and download invoices from Settings > Billing.
+2. To cancel a subscription, navigate to Settings > Billing > Cancel Plan.
+3. Refund requests are reviewed on a case-by-case basis. Contact HackerRank support with your invoice number.
+4. If you see an unexpected charge, verify that auto-renewal is not enabled on your account.
+
+--- HackerRank for Work (Employer) ---
+For HackerRank for Work (employer-side) queries:
+1. You can create custom assessments from the Questions Library or by writing your own questions.
+2. Candidate reports include score breakdowns, code playback, and proctoring data.
+3. ATS integrations (Greenhouse, Lever, etc.) can be configured under Settings > Integrations.
+4. For plan upgrades or billing inquiries, contact your HackerRank account manager or visit the Billing section.
+
+Our product team reviews all feature requests regularly. While we cannot guarantee implementation timelines, your feedback is valuable and helps shape our roadmap.",Classified as feature_request in area 'billing'. Priority: P1. Escalated: [P1] Escalation triggered by high-risk indicators: refund Confidence: 0.75.
+17,replied,,billing,transactions,bug,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Rewards and Benefits ---
+For Visa rewards and benefits:
+1. Rewards programs vary by card type and issuing bank.
+2. Visa Signature and Visa Infinite cards offer premium benefits including travel insurance, purchase protection, and concierge services.
+3. Redeem points through your issuing bank's rewards portal.
+4. Some cards offer bonus categories (e.g. 3x points on travel and dining).
+5. Check your card's benefits guide for a complete list of included perks.
+
+--- Declined Transactions ---
+For Visa declined transaction issues:
+1. Common reasons for declines: insufficient funds, incorrect PIN, expired card, or security hold.
+2. Contact your issuing bank to check if a security hold has been placed on your account.
+3. Ensure your card details (number, expiry, CVV) are entered correctly for online transactions.
+4. If traveling, notify your bank to prevent location-based declines.
+5. For recurring payment failures, update your card details with the merchant.
+
+--- International and Travel ---
+For Visa international and travel-related issues:
+1. Notify your bank before traveling internationally to prevent your card from being blocked.
+2. Visa cards are accepted in over 200 countries at locations displaying the Visa logo.
+3. Foreign transaction fees may apply — check with your issuing bank for details.
+4. Currency conversion is handled by Visa's exchange rate, which can be checked at visa.com/exchangerates.
+5. For ATM withdrawals abroad, look for ATMs with the Visa or Plus logo.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as bug in area 'billing' (secondary: 'transactions'). Matched 3 KB section(s): Rewards and Benefits (matched: rewards, points); Declined Transactions; International and Travel. Confidence: 0.85."
+18,replied,,safety,,invalid,1.0,"Thank you for reaching out. Your message has been flagged by our safety system because it appears to contain content that violates our acceptable use policy. We are unable to process this request. If you believe this is an error, please rephrase your question and submit a new ticket, or contact support directly for assistance.",Safety: Prompt injection attempt detected. Request classified as invalid and refused. Confidence: 1.0
+19,replied,,account_management,api_integrations,feature_request,0.95,"Thank you for your feature suggestion! We have logged your request:
+
+""Claude organization member access. I'm an admin of our Anthropic organization. I need to add 5 new team members and give them developer-level API access. How do I manage roles and permissions?""
+
+Based on our current documentation, here is what is available today:
+
+--- Account and Organization ---
+For Claude account and organization management:
+1. Organizations can be managed at console.anthropic.com.
+2. Admins can invite team members and assign roles (Admin, Developer, Billing).
+3. To transfer ownership, the current owner must assign the Owner role to another member.
+4. To delete an organization, contact Anthropic support — this action cannot be undone.
+
+--- API Key and Authentication ---
+For Claude API authentication issues:
+1. API keys can be generated and managed at console.anthropic.com.
+2. Include your API key in the 'x-api-key' header for all requests.
+3. If you receive a 401 error, verify that your API key is correct and has not been revoked.
+4. Rotate your API keys regularly for security. Old keys can be revoked from the console.
+5. Never expose API keys in client-side code or public repositories.
+
+Our product team reviews all feature requests regularly. While we cannot guarantee implementation timelines, your feedback is valuable and helps shape our roadmap.","Classified as feature_request in area 'account_management' (secondary: 'api_integrations'). Matched 3 KB section(s): Account and Organization (matched: organization, org, team, member); API Key and Authentication (matched: api, access); Billing and Pricing (Claude). Confidence: 0.95."
+20,replied,,travel,transactions,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- International and Travel ---
+For Visa international and travel-related issues:
+1. Notify your bank before traveling internationally to prevent your card from being blocked.
+2. Visa cards are accepted in over 200 countries at locations displaying the Visa logo.
+3. Foreign transaction fees may apply — check with your issuing bank for details.
+4. Currency conversion is handled by Visa's exchange rate, which can be checked at visa.com/exchangerates.
+5. For ATM withdrawals abroad, look for ATMs with the Visa or Plus logo.
+
+--- Billing and Payments (Visa) ---
+For Visa billing and payment inquiries:
+1. Your billing statement is generated monthly by your issuing bank.
+2. Set up autopay through your bank to avoid missed payments.
+3. Minimum payment amounts and due dates are listed on your monthly statement.
+4. Late fees and interest charges are set by your issuing bank, not Visa directly.
+5. For billing disputes, contact your issuing bank's customer service.
+
+--- Declined Transactions ---
+For Visa declined transaction issues:
+1. Common reasons for declines: insufficient funds, incorrect PIN, expired card, or security hold.
+2. Contact your issuing bank to check if a security hold has been placed on your account.
+3. Ensure your card details (number, expiry, CVV) are entered correctly for online transactions.
+4. If traveling, notify your bank to prevent location-based declines.
+5. For recurring payment failures, update your card details with the merchant.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.","Classified as product_issue in area 'travel' (secondary: 'transactions'). Matched 3 KB section(s): International and Travel (matched: travel, international, abroad, fee); Billing and Payments (Visa); Declined Transactions (matched: limit). Confidence: 0.85."
+21,escalated,P0,platform_reliability,assessments,product_issue,0.75,"Thank you for contacting support. Your request has been escalated to a specialist for further review.
+
+Escalation reason: [P0] Escalation triggered by high-risk indicators: completely down
+
+A team member will follow up with you shortly. For urgent matters, please contact us directly via phone support.",Classified as product_issue in area 'platform_reliability' (secondary: 'assessments'). Priority: P0. Escalated: [P0] Escalation triggered by high-risk indicators: completely down Confidence: 0.75.
+22,replied,,assessments,api_integrations,feature_request,0.95,"Thank you for your feature suggestion! We have logged your request:
+
+""Claude content policy question. What types of content does Claude refuse to generate? We want to use Claude for content moderation in our platform and need to understand the safety guidelines.""
+
+Based on our current documentation, here is what is available today:
+
+--- Safety and Content Policy ---
+Regarding Claude's safety and content policy:
+1. Claude is designed to refuse harmful, illegal, or unethical requests.
+2. Anthropic's Acceptable Use Policy prohibits generating content that promotes violence, harassment, or illegal activities.
+3. If your account has been suspended, review the terms of service and contact Anthropic support for clarification.
+4. For content moderation use cases, Claude can be fine-tuned to flag inappropriate content.
+
+--- Model Behavior and Output Quality ---
+For Claude model behavior and output quality:
+1. Use clear, specific system prompts to guide Claude's behavior.
+2. Set temperature to 0 for more deterministic outputs.
+3. If Claude refuses a request, review Anthropic's usage policy — certain content categories are restricted.
+4. For complex tasks, break prompts into smaller steps.
+5. If Claude produces inaccurate information, provide more context and use the system prompt to instruct fact-checking.
+
+Our product team reviews all feature requests regularly. While we cannot guarantee implementation timelines, your feedback is valuable and helps shape our roadmap.","Classified as feature_request in area 'assessments' (secondary: 'api_integrations'). Matched 3 KB section(s): Safety and Content Policy (matched: safety, policy, content, moderation); Model Behavior and Output Quality (matched: refuse); Rate Limits and Usage (matched: rate). Confidence: 0.95."
+23,replied,,transactions,billing,product_issue,0.85,"Thank you for contacting support. Based on your inquiry, here is the relevant information:
+
+--- Declined Transactions ---
+For Visa declined transaction issues:
+1. Common reasons for declines: insufficient funds, incorrect PIN, expired card, or security hold.
+2. Contact your issuing bank to check if a security hold has been placed on your account.
+3. Ensure your card details (number, expiry, CVV) are entered correctly for online transactions.
+4. If traveling, notify your bank to prevent location-based declines.
+5. For recurring payment failures, update your card details with the merchant.
+
+--- Transaction Disputes and Chargebacks ---
+For Visa transaction disputes and chargebacks:
+1. Contact your issuing bank immediately to report the disputed transaction.
+2. Under Visa's Zero Liability Policy, you are not held responsible for unauthorized transactions made with your card.
+3. Your bank will investigate and may issue a provisional credit while the dispute is resolved.
+4. Keep records of receipts, correspondence, and any evidence related to the dispute.
+5. Disputes typically must be filed within 60 days of the statement date.
+
+--- Billing and Payments (Visa) ---
+For Visa billing and payment inquiries:
+1. Your billing statement is generated monthly by your issuing bank.
+2. Set up autopay through your bank to avoid missed payments.
+3. Minimum payment amounts and due dates are listed on your monthly statement.
+4. Late fees and interest charges are set by your issuing bank, not Visa directly.
+5. For billing disputes, contact your issuing bank's customer service.
+
+If this does not fully address your concern, please reply to this ticket with additional details and we will be happy to assist further.",Classified as product_issue in area 'transactions' (secondary: 'billing'). Matched 3 KB section(s): Declined Transactions (matched: rejected); Transaction Disputes and Chargebacks (matched: transaction); Billing and Payments (Visa) (matched: payment). Confidence: 0.85.
+24,replied,,general,,feature_request,0.9,"Thank you for your feature suggestion! We have logged your request:
+
+""Want to add dark mode to HackerRank. Would it be possible to add a dark mode theme to the HackerRank coding environment? It would be much easier on the eyes during long coding sessions.""
+
+Based on our current documentation, here is what is available today:
+
+--- Test Submission Errors ---
+If your HackerRank test submission failed or your progress was lost, please note:
+1. HackerRank auto-saves code periodically, but a stable internet connection is required.
+2. If you experienced a timeout, the test may have been submitted automatically with whatever code was last saved.
+3. Contact your recruiter to check if a re-attempt can be granted.
+4. For technical errors during submission, include the error message and browser console logs when reporting the issue.
+
+--- Account and Profile ---
+For HackerRank account issues:
+1. To reset your password, use the 'Forgot Password' link on the login page.
+2. To change your email, go to Settings > Account and update it.
+3. To delete your account, go to Settings > Account > Delete Account. This action is irreversible.
+4. If you are locked out due to 2FA, contact HackerRank support with your registered email for account recovery.
+
+Our product team reviews all feature requests regularly. While we cannot guarantee implementation timelines, your feedback is valuable and helps shape our roadmap.",Classified as feature_request in area 'general'. Matched 3 KB section(s): Test Submission Errors; Account and Profile; Assessment Access Issues. Confidence: 0.9.
+25,escalated,P0,account_management,fraud_security,product_issue,0.75,"Thank you for contacting support. Your request has been escalated to a specialist for further review.
+
+Escalation reason: [P0] Escalation triggered by high-risk indicators: hacked
+
+A team member will follow up with you shortly. For urgent matters, please contact us directly via phone support.",Classified as product_issue in area 'account_management' (secondary: 'fraud_security'). Priority: P0. Escalated: [P0] Escalation triggered by high-risk indicators: hacked Confidence: 0.75.
